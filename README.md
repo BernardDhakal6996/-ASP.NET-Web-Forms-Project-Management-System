@@ -29,31 +29,7 @@ A comprehensive web-based project management application built with ASP.NET Web 
 - Oracle Database (with appropriate client libraries)
 - IIS Express (included with Visual Studio)
 
-## 🔧 Setup Instructions
 
-1. **Clone the repository**
-   ```bash
-   git clone <repository-url>
-   cd "Complex web forms"
-   ```
-
-2. **Configure Database Connection**
-   - Open `COURSEWORK/Web.config`
-   - Update the connection string in the `<connectionStrings>` section:
-   ```xml
-   <add name="ConnectionString" 
-        connectionString="Data Source=your_server;User ID=your_user;Password=your_password" 
-        providerName="System.Data.OracleClient"/>
-   ```
-
-3. **Restore NuGet Packages**
-   - Open the solution in Visual Studio
-   - Right-click on the solution and select "Restore NuGet Packages"
-   - Or run: `nuget restore COURSEWORK.sln`
-
-4. **Build the Project**
-   - Press `F5` or click "Start" in Visual Studio
-   - The application will launch in IIS Express
 
 ## 📁 Project Structure
 
@@ -93,23 +69,7 @@ The application uses the following main tables:
 5. **Users**: Manage user accounts and their project assignments
 6. **Analytics**: View performance metrics and top performers
 
-## 🔒 Security Notes
 
-⚠️ **Important**: Before deploying to production:
-- Update database credentials in `Web.config`
-- Remove or secure sensitive connection strings
-- Implement proper authentication and authorization
-- Enable HTTPS/SSL
 
-## 📄 License
 
-This project appears to be a coursework/academic project. Please check with your institution regarding licensing and usage rights.
-
-## 👥 Contributing
-
-This is an academic coursework project. Contributions should align with the project requirements and academic guidelines.
-
-## 📧 Support
-
-For issues or questions related to this project, please refer to your course instructor or academic advisor.
 
